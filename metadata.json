@@ -1,0 +1,6 @@
+{
+  "name": "AI智能体开发管理平台",
+  "description": "一站式企业级AI智能体开发、部署、监控与协同管理平台，提供完备的代码/低代码开发工具、模型训练与推理服务、海量数据集及多维度运维监控能力。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
